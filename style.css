@@ -1,0 +1,229 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #142b4a;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #62d6e8;
+}
+
+/* Home Section */
+.home {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: #1677c8;
+}
+
+.home-content h2 {
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #1677c8;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #142b4a;
+}
+
+/* Footer */
+footer {
+    background-color: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+}
+
+/* Resume Page Styling */
+.page-container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.page-container h1 {
+    text-align: center;
+    color: #142b4a;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.resume-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.resume-section h2 {
+    color: #1677c8;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e5edf5;
+    padding-bottom: 10px;
+}
+
+.resume-section p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.resume-section ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.resume-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.resume-section th,
+.resume-section td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.resume-section th {
+    background-color: #142b4a;
+    color: white;
+}
+
+.resume-section tr:nth-child(even) {
+    background-color: #f2f6fa;
+}
+
+/* Contact Page Styling */
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details p {
+    margin-bottom: 15px;
+}
+
+.contact-details a {
+    color: #1677c8;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Form */
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#contactForm label {
+    font-weight: bold;
+    color: #142b4a;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #1677c8;
+}
+
+#contactForm textarea {
+    resize: vertical;
+}
+
+#contactForm button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    width: fit-content;
+}
